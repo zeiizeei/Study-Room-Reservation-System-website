@@ -1,0 +1,53 @@
+/* ==========================================================================
+   THEME  -  the only file you need to edit to change fonts and colors.
+   1) Put your font files into the /fonts folder and register them below.
+   2) Replace the color values in :root with your palette.
+   ========================================================================== */
+
+/* ---- 1) FONTS ------------------------------------------------------------
+   Example (uncomment and change the file names / family names):
+
+@font-face {
+  font-family: "MyDisplayFont";
+  src: url("../fonts/MyDisplayFont.woff2") format("woff2"),
+       url("../fonts/MyDisplayFont.ttf") format("truetype");
+  font-weight: 400 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "MyBodyFont";
+  src: url("../fonts/MyBodyFont.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+*/
+
+:root {
+  /* ---- fonts: Outfit (loaded from Google Fonts in index.html, or drop Outfit files into /fonts) ---- */
+  --font-display: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-body: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  /* ---- palette: 790D16 / E5D3AF / F5EFE1 / AEC4D4 ---- */
+  --color-bg: #F5EFE1;            /* page background */
+  --color-surface: #FCFAF4;       /* cards, inputs (lighter tint of F5EFE1) */
+  --color-surface-alt: #EFE4CB;   /* subtle panels, table header (tint of E5D3AF) */
+  --color-text: #2A1A1C;          /* main text */
+  --color-muted: #6E5C58;         /* secondary text */
+  --color-border: #E5D3AF;
+
+  --color-primary: #790D16;       /* main buttons, active nav, header */
+  --color-primary-contrast: #F5EFE1;  /* text on primary */
+  --color-accent: #AEC4D4;        /* highlights */
+  --color-focus: #3F6D8F;         /* keyboard focus ring (darker AEC4D4 for visibility) */
+
+  --color-success: #2F5F80;       /* free slot, confirmations (blue family of AEC4D4) */
+  --color-success-bg: #DCE8F0;
+  --color-warning: #7A5410;       /* late-cancellation warning (dark sand) */
+  --color-warning-bg: #F3E6C6;
+  --color-danger: #790D16;        /* errors, block, taken slot */
+  --color-danger-bg: #F4DEDB;
+
+  /* ---- shape ---- */
+  --radius: 12px;
+  --shadow: 0 1px 2px rgba(60,20,20,.06), 0 6px 20px rgba(60,20,20,.07);
+}
